@@ -1,0 +1,48 @@
+DXR Play for Windows: licenses and third-party notices
+======================================================
+
+DXR Play's own files (bin\, profiles\, launcher\dxr-play-launcher.*, the setup program)
+  Copyright 2026 The DisplayXR Project. Boost Software License 1.0: DisplayXR-BSL-1.0.txt
+
+This kit also contains the software below. Each license text is in this folder.
+
+Graphics libraries (dlls\)
+--------------------------
+dlls\x64\d3d11.dll, dxgi.dll
+  A modified version of DXVK (zlib): dxvk-LICENSE.txt
+  Includes dxbc-spirv, modified (MIT): dxbc-spirv-LICENSE.txt
+  and libdisplay-info (MIT): libdisplay-info-LICENSE.txt
+  Source: https://github.com/DisplayXR/displayxr-dxvk
+          https://github.com/DisplayXR/displayxr-dxbc-spirv
+
+dlls\x64-d3d12\d3d12.dll, d3d12core.dll
+  A modified version of vkd3d-proton (GNU LGPL, version 2.1 or later):
+  vkd3d-proton-COPYING.txt, vkd3d-proton-LGPL-2.1.txt, vkd3d-proton-AUTHORS.txt
+  Includes dxil-spirv, modified (MIT, with its third-party parts): dxil-spirv-LICENSE.txt,
+  glslang-spirv-BSD-3-Clause.txt, and dxbc-spirv (MIT): dxbc-spirv-LICENSE.txt
+  Source: https://github.com/DisplayXR/displayxr-vkd3d-proton
+          https://github.com/DisplayXR/displayxr-dxil-spirv
+  You may replace these two DLLs with your own build of that source.
+
+manifest.json names the exact source commit of each library in this kit.
+These libraries use the Khronos Vulkan and SPIR-V headers (Apache-2.0 or MIT: Apache-2.0.txt) and
+the mingw-w64 winpthreads library (winpthreads-COPYING.txt).
+They are not supported by the DXVK or vkd3d-proton projects. Report faults to DisplayXR.
+
+Launcher (launcher\)
+--------------------
+.NET runtime (MIT): dotnet-LICENSE.txt, dotnet-THIRD-PARTY-NOTICES.txt
+Avalonia (MIT): Avalonia-LICENSE.txt, Avalonia-NOTICE.txt
+SkiaSharp and Skia: SkiaSharp-LICENSE.txt, SkiaSharp-THIRD-PARTY-NOTICES.txt
+HarfBuzzSharp and HarfBuzz: HarfBuzzSharp-LICENSE.txt, HarfBuzzSharp-THIRD-PARTY-NOTICES.txt
+ANGLE (BSD 3-Clause): ANGLE-LICENSE.txt
+MicroCom (MIT): MicroCom-LICENSE.txt
+Tmds.DBus.Protocol (MIT): Tmds.DBus-LICENSE.txt
+Inter font (SIL Open Font License 1.1): Inter-font-OFL.txt
+
+Bridge (bin\dxr-bridge\, bin\dxr-display-info.exe)
+--------------------------------------------------
+Built with the Khronos OpenXR and Vulkan headers (Apache-2.0 or MIT): Apache-2.0.txt
+
+Game, store and engine names belong to their owners. DXR Play is not affiliated with any game
+publisher, store or engine maker, and contains no game files.
