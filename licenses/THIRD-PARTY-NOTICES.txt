@@ -24,6 +24,11 @@ dlls\x64-d3d12\d3d12.dll, d3d12core.dll
           https://github.com/DisplayXR/displayxr-dxil-spirv
   You may replace these two DLLs with your own build of that source.
 
+dlls\x64-d3d12\dxcompiler.dll
+  The DirectX Shader Compiler, an unmodified release binary. MIT and the LLVM license
+  (DXC-LICENSE-MIT.txt, DXC-LICENSE-LLVM.txt).
+  Source: https://github.com/microsoft/DirectXShaderCompiler
+
 manifest.json names the exact source commit of each library in this kit.
 These libraries use the Khronos Vulkan and SPIR-V headers (Apache-2.0 or MIT: Apache-2.0.txt) and
 the mingw-w64 winpthreads library (winpthreads-COPYING.txt).
