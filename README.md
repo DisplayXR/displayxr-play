@@ -36,12 +36,14 @@ them. Close your games and DXR Play first.
 
 ## Source and licenses
 
-The graphics libraries in the kit are modified versions of open source projects. Their source:
+The Direct3D libraries in the kit are modified versions of open source projects. The shader compiler is
+unmodified. Their source:
 
 | Library | Source | License |
 |---|---|---|
 | Direct3D 11 | [displayxr-dxvk](https://github.com/DisplayXR/displayxr-dxvk), [displayxr-dxbc-spirv](https://github.com/DisplayXR/displayxr-dxbc-spirv) | zlib, MIT |
 | Direct3D 12 | [displayxr-vkd3d-proton](https://github.com/DisplayXR/displayxr-vkd3d-proton), [displayxr-dxil-spirv](https://github.com/DisplayXR/displayxr-dxil-spirv) | LGPL-2.1-or-later, MIT |
+| Shader compiler (`dxcompiler.dll`) | [DirectXShaderCompiler](https://github.com/microsoft/DirectXShaderCompiler) v1.10.2611 | University of Illinois/NCSA (LLVM), MIT |
 
 `manifest.json` in the installed folder names the exact commits. DXR Play's own files are under the
 Boost Software License 1.0; their source will follow in this repository. All license texts are in
